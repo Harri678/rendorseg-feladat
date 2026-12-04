@@ -17,5 +17,5 @@ model SpeedingTicket{
   licensPlate String
   speed Int
   fine Int
-  active Boolean
+  active Boolean @default(false)
 }
